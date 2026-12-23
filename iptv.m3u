@@ -98,7 +98,7 @@ http://107.150.60.122/live/xzws.m3u8
 #EXTINF:-1 tvg-id="CETV1" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV1.png" group-title="央视频道",CETV1
 http://123.117.173.7:8118/rtp/239.3.1.57:8152
 #EXTINF:-1 tvg-id="CETV2" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV2.png" group-title="央视频道",CETV2
-http://123.117.173.7:8118/rtp/239.3.1.54:4120
+http://123.122.185.25:6688/rtp/239.3.1.54:4120
 #EXTINF:-1 tvg-id="CETV4" tvg-logo="https://gcore.jsdelivr.net/gh/taksssss/tv/icon/CETV4.png" group-title="央视频道",CETV4
 http://123.117.173.7:8118/rtp/239.3.1.56:4120
 #EXTINF:-1 tvg-id="三沙卫视" tvg-logo="https://gitee.com/qttv/tv/raw/master/logo/三沙卫视.png" group-title="卫视频道",三沙卫视
